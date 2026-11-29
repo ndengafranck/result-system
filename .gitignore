@@ -68,3 +68,4 @@ env/
 .ruff_cache/
 htmlcov/
 .coverage
+*.sqlite3
